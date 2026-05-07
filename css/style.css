@@ -1,0 +1,119 @@
+.flex {
+  display: flex;
+  flex-direction: column;
+  gap: 200px;
+}
+
+.line {
+  width: 700px;
+  height: 5px;
+  background-color: black;
+}
+
+.line2 {
+  width: 800px;
+  align-self: flex-end;
+  animation-name: line2;
+  position: relative;
+  transform: rotate(-5deg);
+}
+
+.quadrat {
+  fill: pink;
+  stroke-width: 5px;
+  stroke: brown;
+}
+
+.rectangle {
+  fill: #10de10;
+  stroke-width: 5px;
+  stroke: black;
+}
+
+.ellipse {
+  fill: orange;
+  stroke-width: 5px;
+  stroke: green;
+}
+
+.circle {
+  margin-left: 50px;
+  fill: yellow;
+  stroke-width: 5px;
+  stroke: blue;
+  overflow: visible;
+  position: absolute;
+  animation: circle linear, color step-end;
+  animation-duration: 4s;
+  animation-fill-mode: forwards;
+}
+
+@keyframes circle {
+  0% {
+    transform: translate(-80px, -100px);
+  }
+  10% {
+    transform: translate(0);
+  }
+  20% {
+    transform: translate(80px, -100px);
+  }
+  30% {
+    transform: translate(300px, 230px);
+  }
+  40% {
+    transform: translate(170px, 120px);
+  }
+  50% {
+    transform: translate(-100px, 415px);
+  }
+  60% {
+    transform: translate(-200px, 270px);
+  }
+  70% {
+    transform: translate(-350px, 415px);
+  }
+  80% {
+    transform: translate(-480px, 300px);
+  }
+  90% {
+    transform: translate(-565px, 415px);
+  }
+  93% {
+    transform: translate(-500px, 415px);
+  }
+  96% {
+    transform: translate(-400px, 415px);
+  }
+  100% {
+    transform: translate(-300px, 415px);
+  }
+}
+@keyframes color {
+  30% {
+    fill: orange;
+    stroke: green;
+  }
+  40% {
+    fill: yellow;
+    stroke: blue;
+  }
+  50% {
+    fill: orange;
+    stroke: green;
+  }
+  60% {
+    fill: yellow;
+    stroke: blue;
+  }
+  70% {
+    fill: orange;
+    stroke: green;
+  }
+  80% {
+    fill: yellow;
+    stroke: blue;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
